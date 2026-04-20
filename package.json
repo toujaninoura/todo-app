@@ -1,0 +1,14 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "Simple todo list — vanilla JS + localStorage",
+  "scripts": {
+    "test": "jest --testEnvironment jsdom",
+    "lint": "echo 'no linter configured'",
+    "build": "echo 'no build step'"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0"
+  }
+}
